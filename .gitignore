@@ -1,0 +1,5 @@
+*.csv
+*.pkl
+05-oanda.cfg
+.DS_Store
+.ipynb_checkpoints/
